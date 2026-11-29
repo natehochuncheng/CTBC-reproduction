@@ -1,0 +1,60 @@
+{
+  "task": "Isaac-Limx-WF-Blind-Flat-v0",
+  "num_envs": 4,
+  "additional_iterations": 1,
+  "seed": 42,
+  "save_interval": 100,
+  "upstream_revision": "a5645b1b4798c38a6076103ee6261b06865578e2",
+  "script_sha256": "bf4a1cb3197a99396661c4b9719c7e2d4f203984e83f13b9fdbd533ff9066d2a",
+  "adapter_sha256": "6693ee8010be61017cd7fd975315efdb7acccd2566a0c28084746c7bb27860cd",
+  "ctbc_source_sha256": {
+    "ctbc_core.py": "8afeb292d8e38671dcddad2dcd75b4aad9d67369011ab81aa7cc069d2fb0ccb3",
+    "ctbc_action_mixer.py": "0df68b5a0d9ceb61189b35119ded91d1da1c577cd0bdd442f984a9b6ec805418",
+    "ctbc_gym_wrapper.py": "25c0f0caf8c1a6d136a2c9e6eff09b6d2f91bdde32771ea952b8ac662bac46e8",
+    "ctbc_conditional_rewards.py": "f4b7b8ecea3fa301df670cfd1522b649f66a903d8f7aa8aeac2e932a9c8a483f",
+    "ctbc_isaac_reward_terms.py": "ad3cc586823c303bd49113f2c5a3d58a5db42004ee8bf7caadbb8bcb96db597e",
+    "ctbc_paper_terrain.py": "f49b52d5d93f6387541f36038ef26d7519fa11dce28a2445c76b410f15725556",
+    "ctbc_paper_observations.py": "f16367e6a528339e2679c903afe53ca3c9771c97eb5a17ab6cbbe7b9ced7f086",
+    "ctbc_paper_reward_cfg.py": "8de169e7c1b09affbe8d7a9e22ff37c87e4504863fd65fcc4af2f9729927c868",
+    "ctbc_paper_reward_terms.py": "1dd9a7704dfc9d01aebebb65ac7794f8b994ddd68f4ea6cd7b9de081bb25e344"
+  },
+  "source_checkpoint": null,
+  "note": "Integration smoke only; approximate paper-shaped terrain and observation profile; assumed 40 Nm, A=0.06 and horizon=100; reward subset is incomplete and uses approximate target/gating/raycast; vendor rewards excluded.",
+  "near_step": false,
+  "conditioned_rewards": false,
+  "verify_closed_loop": false,
+  "paper_terrain": true,
+  "paper_reward_subset": true,
+  "velocity_limits_rad_s": [
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    39.999996185302734,
+    39.999996185302734
+  ],
+  "effort_limits_nm": [
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    40.0,
+    40.0
+  ],
+  "joint_names": [
+    "abad_L_Joint",
+    "abad_R_Joint",
+    "hip_L_Joint",
+    "hip_R_Joint",
+    "knee_L_Joint",
+    "knee_R_Joint",
+    "wheel_L_Joint",
+    "wheel_R_Joint"
+  ],
+  "torch_version": "2.7.0+cu128",
+  "cuda_version": "12.8"
+}

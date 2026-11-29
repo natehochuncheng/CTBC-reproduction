@@ -1,0 +1,9 @@
+[submodule "tron1-rl-isaaclab"]
+	path = tron1-rl-isaaclab
+	url = https://github.com/limxdynamics/tron1-rl-isaaclab.git
+[submodule "tron1-rl-deploy-python"]
+	path = tron1-rl-deploy-python
+	url = https://github.com/limxdynamics/tron1-rl-deploy-python.git
+[submodule "tron1-robot-description"]
+	path = tron1-robot-description
+	url = https://github.com/limxdynamics/tron1-robot-description.git

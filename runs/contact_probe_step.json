@@ -1,0 +1,33 @@
+{
+  "step_present": true,
+  "step_height_m": 0.08,
+  "step_front_x_m": 0.7,
+  "command_x_m_s": 0.35,
+  "sensor": "net normal force, world xy, once per 0.02 s; tangential force excluded",
+  "threshold_n": 30.0,
+  "frames": 250,
+  "terminated": false,
+  "max_left_xy_n": 367.9237976074219,
+  "max_right_xy_n": 366.4298400878906,
+  "above_threshold_frames": 49,
+  "stable_frames": 39,
+  "first_selected": {
+    "time_s": 1.76,
+    "base_x_m": 0.5261907577514648,
+    "base_z_m": 0.7861177325248718,
+    "left_fx_n": -54.5056037902832,
+    "left_fy_n": 3.027456063620093e-10,
+    "right_fx_n": 1.369254823657684e-05,
+    "right_fy_n": 0.0,
+    "left_xy_n": 54.5056037902832,
+    "right_xy_n": 1.369254823657684e-05,
+    "left_above_threshold": 1,
+    "right_above_threshold": 0,
+    "left_stable": 0,
+    "right_stable": 0,
+    "selected_leg": 0,
+    "terminated": 0,
+    "truncated": 0
+  },
+  "note": "Controlled force-detection probe only; actor has no CTBC, step geometry is not paper training terrain."
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "checkpoint": "C:\\Users\\nate\\Documents\\ChatGPT\\ERG2081\\CTBC_reproduction\\tron1-rl-deploy-python\\controllers\\model\\WF_TRON1A\\policy\\isaaclab\\policy.onnx",
+    "iteration": null,
+    "num_envs": 32,
+    "steps": 500,
+    "seed": 1234,
+    "survived_full_trial": 31,
+    "mean_time_to_first_failure_or_end_s": 9.91625,
+    "mean_planar_velocity_error_while_alive_m_s": 0.3453196186323898,
+    "evaluation": "Random velocity commands and reset randomization; observation noise and external pushes disabled. Metrics stop at first termination. Simulator may auto-reset after termination."
+  }
+]

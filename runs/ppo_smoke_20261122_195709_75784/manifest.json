@@ -1,0 +1,54 @@
+{
+  "task": "Isaac-Limx-WF-Blind-Flat-v0",
+  "num_envs": 4,
+  "additional_iterations": 6,
+  "seed": 1234,
+  "save_interval": 3,
+  "upstream_revision": "a5645b1b4798c38a6076103ee6261b06865578e2",
+  "script_sha256": "e41fc3825a1b9d84a9a2ceed3a11ce015c189905254542311d8d845416134646",
+  "adapter_sha256": "6693ee8010be61017cd7fd975315efdb7acccd2566a0c28084746c7bb27860cd",
+  "ctbc_source_sha256": {
+    "ctbc_core.py": "8afeb292d8e38671dcddad2dcd75b4aad9d67369011ab81aa7cc069d2fb0ccb3",
+    "ctbc_action_mixer.py": "0df68b5a0d9ceb61189b35119ded91d1da1c577cd0bdd442f984a9b6ec805418",
+    "ctbc_gym_wrapper.py": "35fc76e94bcdedf5c0a9898bc6e0e87ee01e5707e16d2c85346d6a7afa4ac98d",
+    "ctbc_conditional_rewards.py": "f4b7b8ecea3fa301df670cfd1522b649f66a903d8f7aa8aeac2e932a9c8a483f",
+    "ctbc_isaac_reward_terms.py": "8689a462a4646e3401f0171b8e2baea1f8405ca8b874b606555d0d03f2354b6d"
+  },
+  "source_checkpoint": null,
+  "note": "Integration smoke only; 8 cm box, assumed 40 Nm, A=0.06, horizon=100, contact timing assumptions. Optional four rewards use assumed gate/target/box clearance; official flat rewards remain. Not the paper training task.",
+  "near_step": false,
+  "conditioned_rewards": true,
+  "verify_closed_loop": true,
+  "velocity_limits_rad_s": [
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    39.999996185302734,
+    39.999996185302734
+  ],
+  "effort_limits_nm": [
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    40.0,
+    40.0
+  ],
+  "joint_names": [
+    "abad_L_Joint",
+    "abad_R_Joint",
+    "hip_L_Joint",
+    "hip_R_Joint",
+    "knee_L_Joint",
+    "knee_R_Joint",
+    "wheel_L_Joint",
+    "wheel_R_Joint"
+  ],
+  "torch_version": "2.7.0+cu128",
+  "cuda_version": "12.8"
+}

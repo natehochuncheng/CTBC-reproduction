@@ -1,0 +1,481 @@
+Starting kit application with the following args:  ['D:\\Miniconda\\envs\\env_isaaclab\\Lib\\site-packages\\isaacsim\\exts\\isaacsim.simulation_app\\isaacsim\\simulation_app\\simulation_app.py', 'D:\\Miniconda\\envs\\env_isaaclab\\Lib\\site-packages\\isaacsim\\apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=D:\\Miniconda\\envs\\env_isaaclab\\Lib\\site-packages\\isaacsim\\kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', 'D:\\Miniconda\\envs\\env_isaaclab\\Lib\\site-packages\\isaacsim/exts', '--ext-folder', 'D:\\Miniconda\\envs\\env_isaaclab\\Lib\\site-packages\\isaacsim/apps', '--/app/vulkan=false', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=32', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=32', '--portable', '--no-window', '--/app/window/hideUi=1']
+Passing the following args to the base kit application:  []
+[Info] [carb] Logging to file: d:/miniconda/envs/env_isaaclab/lib/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim Python/5.1/kit_20261122_160318.log
+2026-11-22T08:03:18Z [27ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/miniconda/envs/env_isaaclab/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\cc334100-cd32-4673-acac-97312d73bc42.dmp'
+[0.260s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.540s] [ext: omni.metrics.core-0.0.3] startup
+[0.543s] [ext: omni.client.lib-1.1.0] startup
+[0.574s] [ext: omni.blobkey-1.1.2] startup
+[0.576s] [ext: omni.stats-1.0.1] startup
+[0.581s] [ext: omni.datastore-0.0.0] startup
+[0.586s] [ext: omni.client-1.3.0] startup
+[0.600s] [ext: omni.ujitso.default-1.0.0] startup
+[0.607s] [ext: omni.hsscclient-1.1.2] startup
+[0.638s] [ext: omni.gpu_foundation.shadercache.d3d12-1.0.0] startup
+[0.653s] [ext: omni.assets.plugins-0.0.0] startup
+[0.661s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.717s] [ext: carb.windowing.plugins-1.0.0] startup
+[0.984s] [ext: omni.kit.renderer.init-0.0.0] startup
+[0.987s] [ext: omni.materialx.libs-1.0.7] startup
+[1.008s] [ext: omni.usd.config-1.0.6] startup
+[1.043s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[1.047s] [ext: omni.usd.libs-1.0.1] startup
+[1.259s] [ext: omni.mdl-56.0.3] startup
+[1.288s] [ext: omni.iray.libs-0.0.0] startup
+[1.319s] [ext: omni.mdl.neuraylib-0.2.12] startup
+[1.344s] [ext: omni.kit.usd.mdl-1.1.5] startup
+[1.546s] [ext: omni.kit.pipapi-0.0.0] startup
+[1.549s] [ext: omni.kit.loop-isaac-1.3.7] startup
+[1.553s] [ext: omni.kit.test-2.0.1] startup
+[1.745s] [ext: omni.kit.telemetry-0.5.2] startup
+[1.769s] [ext: omni.appwindow-1.1.10] startup
+[1.776s] [ext: omni.kit.renderer.core-1.1.0] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 617.14        | Graphics API: D3D12
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5060 Laptop.. | Yes: 0 |     | 7899    MB | 10de      | 952a0100.. |
+|     |                                  |        |     |            | 2d59      | 0          |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: Windows 11 Home China, Version: 10.0 (25H2), Build: 26200, Kernel: 10.0.26100.9974
+| Processor: AMD Ryzen 9 8945HX with Radeon Graphics        
+| Cores: 16 | Logical Cores: 32
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 32560 | Free Memory: 14779
+| Total Page/Swap (MB): 55088 | Free Page/Swap: 24126
+|---------------------------------------------------------------------------------------------|
+[1.799s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[1.811s] [ext: omni.kit.renderer.imgui-2.0.5] startup
+2026-11-22T08:03:20Z [1,691ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+[1.842s] [ext: omni.ui-2.27.1] startup
+[1.866s] [ext: omni.kit.mainwindow-1.0.3] startup
+[1.871s] [ext: carb.audio-0.1.0] startup
+[1.874s] [ext: omni.uiaudio-1.0.0] startup
+[1.880s] [ext: omni.kit.uiapp-0.0.0] startup
+[1.880s] [ext: omni.usd.schema.metrics.assembler-107.3.1] startup
+[1.900s] [ext: omni.anim.navigation.schema-107.3.3] startup
+[1.916s] [ext: omni.usd.schema.anim-0.0.0] startup
+[1.981s] [ext: omni.usd.schema.audio-0.0.0] startup
+[1.994s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[2.009s] [ext: omni.usd.schema.physx-107.3.26] startup
+[2.056s] [ext: omni.usd_resolver-1.0.0] startup
+[2.072s] [ext: omni.usd.core-1.5.3] startup
+[2.075s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[2.119s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[2.137s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[2.148s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[2.160s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[2.172s] [ext: omni.activity.core-1.0.3] startup
+[2.177s] [ext: omni.kit.widget.nucleus_connector-2.0.1] startup
+[2.187s] [ext: omni.kit.usd_undo-0.1.8] startup
+[2.189s] [ext: omni.graph.exec-0.9.6] startup
+[2.192s] [ext: omni.kit.actions.core-1.0.0] startup
+[2.202s] [ext: usdrt.scenegraph-7.6.1] startup
+[2.294s] [ext: omni.resourcemonitor-107.0.1] startup
+[2.304s] [ext: omni.kit.exec.core-0.13.4] startup
+[2.313s] [ext: omni.timeline-1.0.14] startup
+[2.320s] [ext: omni.kit.commands-1.4.10] startup
+[2.338s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[2.346s] [ext: omni.hydra.usdrt_delegate-7.5.1] startup
+[2.366s] [ext: omni.hydra.scene_delegate-0.3.4] startup
+[2.373s] [ext: omni.usd-1.13.10] startup
+[2.504s] [ext: omni.inspect-1.0.2] startup
+[2.510s] [ext: omni.kit.notification_manager-1.0.10] startup
+[2.518s] [ext: omni.graph.core-2.184.5] startup
+[2.524s] [ext: isaacsim.core.deprecation_manager-0.2.7] startup
+[2.526s] [ext: omni.anim.graph.schema-107.3.3] startup
+[2.542s] [ext: omni.usd.schema.flow-107.1.1] startup
+[2.544s] [ext: omni.usd.schema.isaac-3.0.5] startup
+[2.544s] [ext: omni.usd.schema.omni_lens_distortion-0.0.0] startup
+[2.547s] [ext: isaacsim.robot.schema-3.6.0] startup
+[2.583s] [ext: omni.kit.asset_converter-5.0.17] startup
+[2.603s] [ext: omni.usd.schema.render_settings.rtx-0.0.0] startup
+[2.607s] [ext: omni.kit.helper.file_utils-0.1.9] startup
+[2.611s] [ext: omni.kit.menu.core-1.1.2] startup
+[2.614s] [ext: omni.kit.widget.path_field-2.0.11] startup
+[2.618s] [ext: omni.kit.widget.filebrowser-2.12.3] startup
+[2.648s] [ext: omni.kit.widget.context_menu-1.2.5] startup
+[2.653s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[2.658s] [ext: omni.kit.clipboard-1.0.5] startup
+[2.662s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[2.675s] [ext: omni.ui.scene-1.11.5] startup
+[2.684s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[2.688s] [ext: omni.kit.usd.layers-2.2.11] startup
+[2.712s] [ext: omni.kit.window.filepicker-2.13.4] startup
+[2.776s] [ext: omni.kit.widget.filter-1.1.4] startup
+[2.779s] [ext: omni.kit.hotkeys.core-1.3.10] startup
+[2.793s] [ext: omni.kit.context_menu-1.8.6] startup
+[2.801s] [ext: omni.kit.property.adapter.core-1.0.2] startup
+[2.813s] [ext: omni.kit.window.file_exporter-1.0.33] startup
+[2.821s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[2.829s] [ext: omni.kit.numpy.common-0.1.3] startup
+[2.833s] [ext: omni.kit.widget.stage-3.1.4] startup
+[2.889s] [ext: omni.kit.property.adapter.usd-1.0.2] startup
+[2.895s] [ext: omni.kit.property.adapter.fabric-1.0.3] startup
+[2.901s] [ext: isaacsim.core.version-2.0.6] startup
+[2.904s] [ext: omni.kit.window.file_importer-1.1.18] startup
+[2.907s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[2.910s] [ext: omni.kit.menu.utils-2.0.5] startup
+[2.923s] [ext: omni.kit.window.file-2.0.5] startup
+[2.933s] [ext: omni.kit.window.drop_support-1.0.5] startup
+[2.936s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[2.939s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[2.941s] [ext: omni.kit.widget.graph-2.0.0] startup
+[2.960s] [ext: omni.kit.window.property-1.12.1] startup
+[3.211s] [ext: omni.kit.window.content_browser-3.1.3] startup
+[3.237s] [ext: omni.kit.graph.delegate.default-1.2.3] startup
+[3.240s] [ext: omni.kit.property.usd-4.5.12] startup
+[3.271s] [ext: omni.convexdecomposition-107.3.26] startup
+[3.280s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[3.290s] [ext: omni.kit.material.library-2.0.7] startup
+[3.306s] [ext: omni.kvdb-107.3.26] startup
+[3.316s] [ext: omni.usdphysics-107.3.26] startup
+[3.322s] [ext: omni.physx.foundation-107.3.26] startup
+[3.342s] [ext: omni.localcache-107.3.26] startup
+[3.349s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[3.353s] [ext: omni.physx.cooking-107.3.26] startup
+[3.361s] [ext: omni.physics-107.3.26] startup
+[3.371s] [ext: omni.physx-107.3.26] startup
+[3.393s] [ext: omni.physics.stageupdate-107.3.26] startup
+[3.403s] [ext: omni.physics.physx-107.3.26] startup
+2026-11-22T08:03:22Z [3,271ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+[3.407s] [ext: omni.index.libs-380600.8087.0] startup
+[3.407s] [ext: omni.index-1.0.1] startup
+[3.410s] [ext: omni.volume-0.5.2] startup
+[3.421s] [ext: omni.ujitso.client-0.0.0] startup
+[3.424s] [ext: omni.hydra.rtx.shadercache.d3d12-1.0.0] startup
+[3.430s] [ext: omni.kit.widget.searchable_combobox-1.0.6] startup
+[3.434s] [ext: omni.hydra.rtx-1.0.0] startup
+[3.511s] [ext: omni.kit.widget.settings-1.2.6] startup
+[3.518s] [ext: omni.kit.hydra_texture-1.4.6] startup
+[3.526s] [ext: omni.graph.tools-1.79.2] startup
+[3.623s] [ext: omni.kit.window.preferences-1.8.0] startup
+[3.649s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[3.656s] [ext: omni.graph-1.141.2] startup
+[3.757s] [ext: omni.kit.window.material_graph-1.9.1] startup
+[3.785s] [ext: omni.isaac.dynamic_control-2.0.7] startup
+2026-11-22T08:03:22Z [3,663ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+[3.800s] [ext: isaacsim.storage.native-1.5.1] startup
+[3.809s] [ext: omni.graph.scriptnode-1.50.0] startup
+[3.814s] [ext: omni.hydra.engine.stats-1.0.3] startup
+[3.822s] [ext: omni.kit.viewport.legacy_gizmos-1.0.19] startup
+[3.827s] [ext: omni.kit.raycast.query-1.1.0] startup
+[3.835s] [ext: omni.graph.action_core-1.1.7] startup
+[3.843s] [ext: omni.kit.viewport.scene_camera_model-1.0.6] startup
+[3.855s] [ext: omni.graph.image.core-0.6.1] startup
+[3.859s] [ext: omni.kit.widget.viewport-107.1.3] startup
+[3.877s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[3.881s] [ext: omni.usd.metrics.assembler-107.3.1] startup
+[3.893s] [ext: omni.kit.viewport.window-107.2.0] startup
+[3.935s] [ext: omni.kit.viewport.menubar.core-107.2.1] startup
+[3.992s] [ext: omni.graph.image.nodes-1.3.1] startup
+[3.997s] [ext: omni.usd.metrics.assembler.physics-107.3.26] startup
+[4.003s] [ext: omni.warp.core-1.8.2] startup
+[4.215s] [ext: omni.kit.viewport.utility-1.1.2] startup
+[4.218s] [ext: omni.physics.tensors-107.3.26] startup
+[4.232s] [ext: omni.syntheticdata-0.6.13] startup
+[4.285s] [ext: isaacsim.test.docstring-1.1.0] startup
+[4.302s] [ext: isaacsim.core.utils-3.5.1] startup
+[4.315s] [ext: omni.physx.tensors-107.3.26] startup
+[4.321s] [ext: omni.graph.nodes-1.170.10] startup
+[4.340s] [ext: omni.graph.action_nodes-1.50.4] startup
+[4.347s] [ext: omni.kit.primitive.mesh-1.0.17] startup
+[4.371s] [ext: isaacsim.core.simulation_manager-1.4.4] startup
+[7.327s] [ext: omni.graph.ui_nodes-1.50.5] startup
+[7.336s] [ext: omni.graph.action-1.130.0] startup
+[7.339s] [ext: omni.kit.stage_templates-2.0.0] startup
+[7.353s] [ext: isaacsim.core.prims-0.6.1] startup
+[7.410s] [ext: omni.warp-1.8.2] startup
+[7.431s] [ext: omni.videoencoding-0.1.2] startup
+[7.444s] [ext: isaacsim.core.api-4.8.0] startup
+[7.524s] [ext: isaacsim.core.experimental.utils-0.3.0] startup
+[7.542s] [ext: omni.replicator.core-1.12.27] startup
+2026-11-22T08:03:26Z [7,451ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+Warp 1.8.2 initialized:
+   CUDA Toolkit 12.8, Driver 13.4
+   Devices:
+     "cpu"      : "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD"
+     "cuda:0"   : "NVIDIA GeForce RTX 5060 Laptop GPU" (8 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     C:\Users\nate\AppData\Local\NVIDIA\warp\Cache\1.8.2
+2026-11-22T08:03:26Z [7,622ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-11-22T08:03:26Z [7,622ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-11-22T08:03:26Z [7,624ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[7.763s] [ext: isaacsim.core.experimental.prims-0.8.1] startup
+[7.850s] [ext: omni.kit.window.extensions-1.4.27] startup
+[7.876s] [ext: isaacsim.core.experimental.objects-0.4.0] startup
+[7.902s] [ext: omni.ui_query-1.1.8] startup
+[7.908s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[7.914s] [ext: isaacsim.robot.surface_gripper-3.3.1] startup
+[7.930s] [ext: omni.kit.ui_test-1.3.7] startup
+[7.942s] [ext: omni.graph.visualization.nodes-2.1.3] startup
+[7.985s] [ext: isaacsim.robot_motion.lula-4.0.8] startup
+[8.009s] [ext: isaacsim.core.nodes-3.4.3] startup
+[8.036s] [ext: isaacsim.gui.components-1.2.1] startup
+[8.057s] [ext: isaacsim.robot_motion.motion_generation-8.0.26] startup
+[8.098s] [ext: isaacsim.robot.manipulators-3.3.6] startup
+[8.118s] [ext: isaacsim.core.experimental.materials-0.4.0] startup
+[8.150s] [ext: isaacsim.robot.manipulators.examples-1.1.2] startup
+[8.156s] [ext: isaacsim.cortex.framework-1.0.12] startup
+[8.165s] [ext: isaacsim.cortex.behaviors-2.0.14] startup
+[8.167s] [ext: omni.isaac.cortex.sample_behaviors-2.0.5] startup
+2026-11-22T08:03:26Z [8,036ms] [Warning] [omni.isaac.cortex] omni.isaac.cortex has been deprecated in favor of isaacsim.cortex.framework. Please update your code accordingly.
+2026-11-22T08:03:26Z [8,038ms] [Warning] [omni.isaac.cortex.sample_behaviors] omni.isaac.cortex.sample_behaviors has been deprecated in favor of isaacsim.cortex.behaviors. Please update your code accordingly.
+[8.180s] [ext: omni.kit.widget.zoombar-1.0.6] startup
+[8.192s] [ext: isaacsim.gui.content_browser-0.1.11] startup
+[8.203s] [ext: omni.kit.browser.core-2.3.13] startup
+[8.228s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[8.233s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[8.238s] [ext: omni.kit.usd.collect-2.4.5] startup
+[8.251s] [ext: omni.kit.browser.folder.core-1.10.9] startup
+[8.286s] [ext: omni.kit.window.stage-2.6.1] startup
+[8.318s] [ext: omni.kit.usdz_export-1.0.9] startup
+[8.329s] [ext: omni.kit.tool.collect-2.2.18] startup
+[8.346s] [ext: omni.kit.menu.stage-1.2.7] startup
+[8.353s] [ext: omni.kit.tool.asset_importer-4.3.2] startup
+[8.381s] [ext: isaacsim.robot.wheeled_robots-4.0.24] startup
+[8.460s] [ext: isaacsim.examples.browser-0.2.1] startup
+[8.480s] [ext: isaacsim.asset.importer.urdf-2.4.30] startup
+Warp DeprecationWarning: The `warp.sim` module is deprecated and will be removed in v1.10. Please transition to using the forthcoming Newton library instead.
+[9.034s] [ext: omni.isaac.wheeled_robots-3.0.7] startup
+2026-11-22T08:03:27Z [8,903ms] [Warning] [omni.isaac.wheeled_robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,904ms] [Warning] [omni.isaac.wheeled_robots.controllers] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,905ms] [Warning] [omni.isaac.wheeled_robots.controllers.ackermann_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,907ms] [Warning] [omni.isaac.wheeled_robots.controllers.differential_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,910ms] [Warning] [omni.isaac.wheeled_robots.controllers.holonomic_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,913ms] [Warning] [omni.isaac.wheeled_robots.controllers.quintic_path_planner] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,916ms] [Warning] [omni.isaac.wheeled_robots.controllers.stanley_control] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,917ms] [Warning] [omni.isaac.wheeled_robots.controllers.wheel_base_pose_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,919ms] [Warning] [omni.isaac.wheeled_robots.impl] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,920ms] [Warning] [omni.isaac.wheeled_robots.robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,928ms] [Warning] [omni.isaac.wheeled_robots.robots.holonomic_robot_usd_setup] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,929ms] [Warning] [omni.isaac.wheeled_robots.robots.wheeled_robot] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+[9.065s] [ext: isaacsim.simulation_app-2.12.2] startup
+[9.069s] [ext: omni.isaac.franka-1.0.7] startup
+2026-11-22T08:03:27Z [8,935ms] [Warning] [omni.isaac.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,936ms] [Warning] [omni.isaac.franka.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-11-22T08:03:27Z [8,966ms] [Warning] [omni.isaac.franka.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+[9.101s] [ext: omni.isaac.kit-2.0.6] startup
+2026-11-22T08:03:27Z [8,970ms] [Warning] [omni.isaac.kit] omni.isaac.kit has been deprecated in favor of isaacsim.simulation_app. Please update your code accordingly.
+[9.105s] [ext: omni.kit.selection-0.1.6] startup
+[9.110s] [ext: omni.isaac.lula-4.0.6] startup
+2026-11-22T08:03:27Z [8,977ms] [Warning] [omni.isaac.lula] omni.isaac.lula has been deprecated in favor of isaacsim.robot_motion.lula. Please update your code accordingly.
+[9.113s] [ext: isaacsim.robot_motion.lula_test_widget-1.0.12] startup
+[9.120s] [ext: isaacsim.asset.browser-1.3.23] startup
+[9.254s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[9.264s] [ext: isaacsim.gui.menu-2.4.4] startup
+[9.286s] [ext: omni.isaac.manipulators-3.0.7] startup
+2026-11-22T08:03:27Z [9,154ms] [Warning] [omni.isaac.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:27Z [9,155ms] [Warning] [omni.isaac.manipulators.controllers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,157ms] [Warning] [omni.isaac.manipulators.controllers.pick_place_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,161ms] [Warning] [omni.isaac.manipulators.controllers.stacking_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,162ms] [Warning] [omni.isaac.manipulators.grippers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,163ms] [Warning] [omni.isaac.manipulators.grippers.gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,164ms] [Warning] [omni.isaac.manipulators.grippers.parallel_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,165ms] [Warning] [omni.isaac.manipulators.grippers.surface_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,166ms] [Warning] [omni.isaac.manipulators.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,167ms] [Warning] [omni.isaac.manipulators.manipulators.single_manipulator] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+[9.303s] [ext: omni.isaac.lula_test_widget-1.0.6] startup
+2026-11-22T08:03:28Z [9,172ms] [Warning] [omni.isaac.lula_test_widget] omni.isaac.lula_test_widget has been deprecated in favor of isaacsim.robot_motion.lula_test_widget. Please update your code accordingly.
+[9.308s] [ext: omni.isaac.asset_browser-1.0.6] startup
+2026-11-22T08:03:28Z [9,176ms] [Warning] [omni.isaac.asset_browser] omni.isaac.asset_browser has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[9.314s] [ext: omni.kit.viewport.menubar.display-107.0.3] startup
+[9.321s] [ext: omni.isaac.menu-1.0.6] startup
+2026-11-22T08:03:28Z [9,188ms] [Warning] [omni.isaac.menu] omni.isaac.menu has been deprecated in favor of isaacsim.gui.menu. Please update your code accordingly.
+[9.324s] [ext: omni.isaac.motion_generation-8.0.7] startup
+2026-11-22T08:03:28Z [9,194ms] [Warning] [omni.isaac.motion_generation] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,195ms] [Warning] [omni.isaac.motion_generation.articulation_kinematics_solver] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,196ms] [Warning] [omni.isaac.motion_generation.articulation_motion_policy] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,197ms] [Warning] [omni.isaac.motion_generation.articulation_trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,199ms] [Warning] [omni.isaac.motion_generation.kinematics_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,200ms] [Warning] [omni.isaac.motion_generation.lula] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,201ms] [Warning] [omni.isaac.motion_generation.lula.kinematics] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,202ms] [Warning] [omni.isaac.motion_generation.lula.motion_policies] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,202ms] [Warning] [omni.isaac.motion_generation.lula.path_planners] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,203ms] [Warning] [omni.isaac.motion_generation.lula.trajectory_generator] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,204ms] [Warning] [omni.isaac.motion_generation.motion_policy_controller] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,205ms] [Warning] [omni.isaac.motion_generation.motion_policy_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,206ms] [Warning] [omni.isaac.motion_generation.path_planner_visualizer] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,207ms] [Warning] [omni.isaac.motion_generation.path_planning_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,208ms] [Warning] [omni.isaac.motion_generation.trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,209ms] [Warning] [omni.isaac.motion_generation.world_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+[9.346s] [ext: omni.isaac.assets_check-0.3.13] startup
+2026-11-22T08:03:28Z [9,214ms] [Warning] [omni.isaac.assets_check] omni.isaac.assets_check has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[9.349s] [ext: isaacsim.gui.sensors.icon-2.0.3] startup
+[9.415s] [ext: isaacsim.asset.importer.mjcf-2.5.13] startup
+[9.430s] [ext: omni.sensors.nv.common-3.0.0] startup
+[9.463s] [ext: isaacsim.sensors.physics-0.4.3] startup
+[9.481s] [ext: omni.sensors.net-1.0.0] startup
+[9.511s] [ext: omni.isaac.nucleus-1.0.6] startup
+2026-11-22T08:03:28Z [9,379ms] [Warning] [omni.isaac.nucleus] omni.isaac.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,380ms] [Warning] [omni.isaac.nucleus.nucleus] omni.isaac.nucleus.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,380ms] [Warning] [omni.ext._impl._internal] Found class `Extension` derived from `omni.ext.IExt` in module: 'omni.isaac.nucleus', but it was imported from other extension: 'd:/miniconda/envs/env_isaaclab/lib/site-packages/isaacsim/exts/isaacsim.storage.native/isaacsim/storage/native/impl/extension.py', which is not a subpath to: 'd:\miniconda\envs\env_isaaclab\lib\site-packages\isaacsim\extsdeprecated\omni.isaac.nucleus'. Do not import `IExt` derived class from other extension in your public namespace.
+[9.516s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[9.545s] [ext: isaacsim.robot.policy.examples-4.1.11] startup
+[9.551s] [ext: omni.sensors.nv.wpm-3.0.0] startup
+[9.562s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[9.584s] [ext: isaacsim.util.debug_draw-3.1.0] startup
+[9.594s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[9.622s] [ext: omni.sensors.nv.ids-2.0.0] startup
+[9.631s] [ext: isaacsim.core.cloner-1.4.10] startup
+[9.639s] [ext: isaacsim.sensors.physx-2.3.2] startup
+[9.654s] [ext: isaacsim.sensors.rtx-15.8.4] startup
+[9.677s] [ext: isaacsim.sensors.camera-1.3.6] startup
+[9.697s] [ext: omni.isaac.quadruped-3.0.7] startup
+2026-11-22T08:03:28Z [9,566ms] [Warning] [omni.isaac.quadruped] omni.isaac.quadruped has been deprecated in favor of isaacsim.robot.policy.examples. Please update your code accordingly.
+[9.704s] [ext: omni.isaac.cloner-1.0.7] startup
+2026-11-22T08:03:28Z [9,572ms] [Warning] [omni.isaac.cloner] omni.isaac.cloner has been deprecated in favor of isaacsim.core.cloner. Please update your code accordingly.
+[9.710s] [ext: omni.isaac.range_sensor-4.0.6] startup
+2026-11-22T08:03:28Z [9,578ms] [Warning] [omni.isaac.range_sensor] omni.isaac.range_sensor has been deprecated in favor of isaacsim.sensors.physx. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,579ms] [Warning] [omni.isaac.range_sensor.commands] omni.isaac.range_sensor.commands has been deprecated in favor of isaacsim.sensors.physx.commands. Please update your code accordingly.
+[9.715s] [ext: omni.isaac.sensor-13.0.7] startup
+2026-11-22T08:03:28Z [9,584ms] [Warning] [omni.isaac.sensor] omni.isaac.sensor has been deprecated in favor of isaacsim.sensors.camera, isaacsim.sensors.physics, isaacsim.sensors.physx, and isaacsim.sensors.rtx. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,585ms] [Warning] [omni.isaac.sensor.camera] omni.isaac.sensor.camera has been deprecated in favor of isaacsim.sensors.camera.camera. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,586ms] [Warning] [omni.isaac.sensor.camera_view] omni.isaac.sensor.camera_view has been deprecated in favor of isaacsim.sensors.camera.camera_view. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,587ms] [Warning] [omni.isaac.sensor.commands] omni.isaac.sensor.commands has been deprecated in favor of isaacsim.sensors.physics.commands, isaacsim.sensors.physx.commands, and isaacsim.sensors.rtx.commands. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,588ms] [Warning] [omni.isaac.sensor.contact_sensor] omni.isaac.sensor.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.contact_sensor. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,589ms] [Warning] [omni.isaac.sensor.imu_sensor] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.imu_sensor. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,590ms] [Warning] [omni.isaac.sensor.lidar_rtx] omni.isaac.sensor.lidar_rtx has been deprecated in favor of isaacsim.sensors.rtx.lidar_rtx. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,591ms] [Warning] [omni.isaac.sensor.rotating_lidar_physX] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physix.rotating_lidar_physX. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,595ms] [Warning] [omni.isaac.sensor.scripts.samples.contact_sensor] omni.isaac.sensor.scripts.samples.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.contact_sensor. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,596ms] [Warning] [omni.isaac.sensor.scripts.samples.imu_sensor] omni.isaac.sensor.scripts.samples.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.imu_sensor. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,597ms] [Warning] [omni.isaac.sensor.scripts.samples.lightbeam_sensor] omni.isaac.sensor.scripts.samples.lightbeam_sensor has been deprecated in favor of isaacsim.sensors.physx.scripts.samples.lightbeam_sensor. Please update your code accordingly.
+[9.733s] [ext: omni.kit.menu.create-2.0.1] startup
+[9.743s] [ext: omni.kit.widget.toolbar-2.0.1] startup
+[9.774s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[9.788s] [ext: omni.isaac.core-4.0.7] startup
+2026-11-22T08:03:28Z [9,657ms] [Warning] [omni.isaac.core.physics_context.physics_context] omni.isaac.core.physics_context.physics_context has been deprecated in favor of isaacsim.core.api.physics_context.physics_context. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,659ms] [Warning] [omni.isaac.core.simulation_context.simulation_context] omni.isaac.core.simulation_context.simulation_context has been deprecated in favor of isaacsim.core.api.simulation_context.simulation_context. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,661ms] [Warning] [omni.isaac.core.world.world] omni.isaac.core.world.world has been deprecated in favor of isaacsim.core.api.world.world. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,662ms] [Warning] [omni.isaac.core] omni.isaac.core has been deprecated in favor of isaacsim.core.api. Please update your code accordingly.
+[9.798s] [ext: omni.kit.scripting-107.3.2] startup
+[9.818s] [ext: omni.kit.manipulator.tool.snap-1.5.13] startup
+[9.838s] [ext: omni.kit.manipulator.selector-1.1.3] startup
+[9.845s] [ext: isaacsim.app.about-2.0.11] startup
+[9.857s] [ext: isaacsim.replicator.behavior-1.1.16] startup
+[9.861s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[9.870s] [ext: omni.isaac.window.about-2.0.7] startup
+2026-11-22T08:03:28Z [9,745ms] [Warning] [omni.isaac.window.about] omni.isaac.window.about has been deprecated in favor of isaacsim.app.about. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,745ms] [Warning] [omni.isaac.window.about.about] omni.isaac.window.about.about has been deprecated in favor of isaacsim.app.about.about. Please update your code accordingly.
+[9.882s] [ext: omni.fabric.commands-1.1.6] startup
+[9.893s] [ext: omni.kit.manipulator.prim.core-107.0.8] startup
+[9.914s] [ext: omni.kit.property.audio-1.0.16] startup
+[9.919s] [ext: omni.kit.property.camera-1.0.10] startup
+[9.925s] [ext: omni.kit.property.geometry-2.0.4] startup
+[9.934s] [ext: omni.hydra.scene_api-0.1.2] startup
+[9.941s] [ext: omni.kit.property.light-1.0.12] startup
+[9.960s] [ext: omni.kit.manipulator.prim.fabric-107.0.4] startup
+[9.966s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[9.972s] [ext: omni.kit.property.material-1.11.9] startup
+[10.002s] [ext: omni.kit.property.render-1.2.1] startup
+[10.008s] [ext: omni.kit.property.transform-1.5.13] startup
+[10.019s] [ext: isaacsim.gui.property-1.1.3] startup
+[10.027s] [ext: omni.kit.manipulator.camera-106.0.4] startup
+[10.042s] [ext: omni.kit.manipulator.prim-107.0.0] startup
+[10.042s] [ext: omni.isaac.surface_gripper-2.0.6] startup
+2026-11-22T08:03:28Z [9,908ms] [Warning] [omni.isaac.surface_gripper] omni.isaac.surface_gripper has been deprecated in favor of isaacsim.robot.surface_gripper. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,908ms] [Warning] [omni.ext._impl._internal] Found class `Extension` derived from `omni.ext.IExt` in module: 'omni.isaac.surface_gripper', but it was imported from other extension: 'd:/miniconda/envs/env_isaaclab/lib/site-packages/isaacsim/exts/isaacsim.robot.surface_gripper/isaacsim/robot/surface_gripper/impl/extension.py', which is not a subpath to: 'd:\miniconda\envs\env_isaaclab\lib\site-packages\isaacsim\extsdeprecated\omni.isaac.surface_gripper'. Do not import `IExt` derived class from other extension in your public namespace.
+[10.044s] [ext: omni.kit.manipulator.selection-106.0.1] startup
+[10.053s] [ext: omni.kit.property.bundle-1.4.1] startup
+[10.059s] [ext: omni.kit.property.isaac-1.0.6] startup
+2026-11-22T08:03:28Z [9,926ms] [Warning] [omni.kit.property.isaac] omni.kit.property.isaac has been deprecated in favor of isaacsim.gui.property. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,927ms] [Warning] [omni.kit.property.isaac.widgets] omni.kit.property.isaac.widgets has been deprecated in favor of isaacsim.gui.property.widgets. Please update your code accordingly.
+[10.062s] [ext: omni.isaac.universal_robots-1.0.6] startup
+2026-11-22T08:03:28Z [9,929ms] [Warning] [omni.isaac.universal_robots] omni.isaac.universal_robots has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,930ms] [Warning] [omni.isaac.universal_robots.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-11-22T08:03:28Z [9,935ms] [Warning] [omni.isaac.universal_robots.ur10] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+[10.071s] [ext: omni.isaac.core_nodes-2.0.6] startup
+2026-11-22T08:03:28Z [9,942ms] [Warning] [omni.isaac.core_nodes] omni.isaac.core_nodes has been deprecated in favor of isaacsim.core.nodes. Please update your code accordingly.
+[10.078s] [ext: omni.kit.viewport.menubar.camera-107.0.6] startup
+[10.103s] [ext: omni.kit.viewport.menubar.lighting-107.3.1] startup
+[10.112s] [ext: isaacsim.replicator.writers-1.0.17] startup
+[10.174s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[10.191s] [ext: omni.kit.viewport.menubar.settings-107.0.3] startup
+[10.211s] [ext: omni.kit.window.console-1.1.4] startup
+[10.228s] [ext: isaacsim.replicator.domain_randomization-1.0.16] startup
+[10.239s] [ext: isaacsim.replicator.examples-1.3.6] startup
+[10.246s] [ext: omni.ocio-0.1.1] startup
+[10.257s] [ext: omni.rtx.window.settings-0.6.19] startup
+[10.277s] [ext: omni.kit.window.status_bar-0.1.9] startup
+[10.288s] [ext: omni.kit.window.toolbar-2.0.0] startup
+[10.304s] [ext: omni.replicator.isaac-2.0.8] startup
+2026-11-22T08:03:29Z [10,171ms] [Warning] [omni.replicator.isaac] omni.replicator.isaac has been deprecated in favor of isaacsim.replicator.domain_randomization, isaacsim.replicator.examples, isaacsim.replicator.writers. Please update your code accordingly.
+[10.308s] [ext: omni.replicator.replicator_yaml-2.0.11] startup
+[10.356s] [ext: omni.rtx.settings.core-0.6.5] startup
+[10.371s] [ext: omni.usd.metrics.assembler.ui-107.3.1] startup
+[10.390s] [ext: omni.isaac.utils-2.0.6] startup
+[10.396s] [ext: semantics.schema.editor-2.0.2] startup
+[10.405s] [ext: omni.kit.ui.actions-1.0.5] startup
+[10.412s] [ext: semantics.schema.property-2.0.1] startup
+[10.418s] [ext: omni.isaac.version-2.0.7] startup
+2026-11-22T08:03:29Z [10,285ms] [Warning] [omni.isaac.version] omni.isaac.version has been deprecated in favor of isaacsim.core.version. Please update your code accordingly.
+[10.422s] [ext: omni.isaac.cortex-1.0.5] startup
+[10.424s] [ext: omni.anim.curve.core-1.3.1] startup
+[10.451s] [ext: isaacsim.core.throttling-2.2.2] startup
+[10.460s] [ext: omni.kit.menu.common-2.0.1] startup
+[10.466s] [ext: isaacsim.exp.base-5.1.0] startup
+[10.468s] [ext: isaacsim.exp.base.python-5.1.0] startup
+[10.473s] Simulation App Starting
+2026-11-22T08:03:29Z [11,060ms] [Warning] [omni.fabric.plugin] Warning: attribute overrideClipRange not found for bucket id 9
+
+2026-11-22T08:03:29Z [11,072ms] [Warning] [usdrt.population.plugin] [UsdNoticeHandler] Unhandled attribute type VtArray<std::string> (prim attribute: omni:rtx:material:db:flattener:transmittance_color)
+2026-11-22T08:03:29Z [11,072ms] [Warning] [usdrt.population.plugin] [UsdNoticeHandler] Unhandled attribute type VtArray<std::string> (prim attribute: omni:rtx:material:db:flattener:reflection_roughness_constant)
+2026-11-22T08:03:29Z [11,073ms] [Warning] [usdrt.population.plugin] [UsdNoticeHandler] Unhandled attribute type VtArray<std::string> (prim attribute: omni:rtx:material:db:flattener:ior_constant)
+[11.222s] app ready
+[13.278s] Simulation App Startup Complete
+[INFO]: Parsing configuration from: <class 'bipedal_locomotion.tasks.locomotion.robots.limx_wheelfoot_env_cfg.WFBlindFlatEnvCfg'>
+Setting seed: 42
+[20.581s] [ext: omni.physx.fabric-107.3.26] startup
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 42
+	Physics step-size     : 0.005
+	Rendering step-size   : 0.04
+	Environment step-size : 0.02
+2026-11-22T08:03:40Z [21,207ms] [Warning] [isaaclab.terrains.terrain_importer] Visual material specified for ground plane but no diffuse color found. Using default color: (0.0, 0.0, 0.0)
+[INFO]: Time taken for scene creation : 0.260302 seconds
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]: Traceback (most recent call last):
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\Miniconda\envs\env_isaaclab\Lib\site-packages\gymnasium\envs\registration.py", line 734, in make
+    env = env_creator(**env_spec_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\envs\manager_based_rl_env.py", line 82, in __init__
+    super().__init__(cfg=cfg)
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\envs\manager_based_env.py", line 136, in __init__
+    self.scene = InteractiveScene(self.cfg.scene)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\scene\interactive_scene.py", line 179, in __init__
+    self._add_entities_from_cfg()
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\scene\interactive_scene.py", line 740, in _add_entities_from_cfg
+    self._terrain = asset_cfg.class_type(asset_cfg)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\terrains\terrain_importer.py", line 104, in __init__
+    self.import_ground_plane("terrain")
+2026-11-22T08:03:40Z [21,258ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\terrains\terrain_importer.py", line 218, in import_ground_plane
+    ground_plane_cfg.func(prim_path, ground_plane_cfg)
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\sim\spawners\from_files\from_files.py", line 170, in spawn_ground_plane
+    bind_physics_material(collision_prim_path, f"{prim_path}/physicsMaterial")
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\IsaacLab\source\isaaclab\isaaclab\sim\utils.py", line 177, in wrapper
+    prim: Usd.Prim = stage.GetPrimAtPath(prim_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]: Boost.Python.ArgumentError: Python argument types in
+    Stage.GetPrimAtPath(Stage, NoneType)
+did not match C++ signature:
+    GetPrimAtPath(class pxrInternal_v0_24__pxrReserved__::UsdStage {lvalue}, class pxrInternal_v0_24__pxrReserved__::SdfPath path)
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]: 
+During handling of the above exception, another exception occurred:
+
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]: Traceback (most recent call last):
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]:   File "C:\Users\nate\Documents\ChatGPT\ERG2081\CTBC_reproduction\smoke_tron1.py", line 39, in <module>
+    env = gym.make(task, cfg=cfg)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]:   File "D:\Miniconda\envs\env_isaaclab\Lib\site-packages\gymnasium\envs\registration.py", line 746, in make
+    raise type(e)(
+2026-11-22T08:03:40Z [21,259ms] [Error] [omni.kit.app._impl] [py stderr]: Boost.Python.ArgumentError: Python argument types in
+    Stage.GetPrimAtPath(Stage, NoneType)
+did not match C++ signature:
+    GetPrimAtPath(class pxrInternal_v0_24__pxrReserved__::UsdStage {lvalue}, class pxrInternal_v0_24__pxrReserved__::SdfPath path) was raised from the environment creator for Isaac-Limx-WF-Blind-Flat-v0 with kwargs ({'env_cfg_entry_point': <class 'bipedal_locomotion.tasks.locomotion.robots.limx_wheelfoot_env_cfg.WFBlindFlatEnvCfg'>, 'rsl_rl_cfg_entry_point': WF_TRON1AFlatPPORunnerCfg(seed=42, device='cuda:0', num_steps_per_env=24, max_iterations=10000, empirical_normalization=False, obs_groups=<dataclasses._MISSING_TYPE object at 0x0000018C1CA6B7D0>, clip_actions=None, save_interval=500, experiment_name='wf_tron_1a_flat', run_name='', logger='tensorboard', neptune_project='isaaclab', wandb_project='isaaclab', resume=False, load_run='.*', load_checkpoint='model_.*.pt', class_name='OnPolicyRunner', policy=RslRlPpoActorCriticCfg(class_name='ActorCritic', init_noise_std=1.0, noise_std_type='scalar', actor_obs_normalization=<dataclasses._MISSING_TYPE object at 0x0000019DD0663050>, critic_obs_normalization=<dataclasses._MISSING_TYPE object at 0x0000019DD0D72ED0>, actor_hidden_dims=[512, 256, 128], critic_hidden_dims=[512, 256, 128], activation='elu'), algorithm=RslRlPpoAlgorithmMlpCfg(class_name='PPO', num_learning_epochs=5, num_mini_batches=4, learning_rate=0.001, schedule='adaptive', gamma=0.99, lam=0.95, entropy_coef=0.01, desired_kl=0.01, max_grad_norm=1.0, value_loss_coef=1.0, use_clipped_value_loss=True, clip_param=0.2, normalize_advantage_per_mini_batch=False, rnd_cfg=None, symmetry_cfg=None, obs_history_len=10), encoder=EncoderCfg(output_detach=True, num_input_dim=<dataclasses._MISSING_TYPE object at 0x0000019DD0D73110>, num_output_dim=3, hidden_dims=[256, 128], activation='elu', orthogonal_init=False)), 'cfg': WFBlindFlatEnvCfg(viewer=ViewerCfg(eye=(7.5, 7.5, 7.5), lookat=(0.0, 0.0, 0.0), cam_prim_path='/OmniverseKit_Persp', resolution=(1280, 720), origin_type='env', env_index=0, asset_name=None, body_name=None), sim=SimulationCfg(physics_prim_path='/physicsScene', device='cuda:0', dt=0.005, render_interval=8, gravity=(0.0, 0.0, -9.81), enable_scene_query_support=False, use_fabric=True, physx=PhysxCfg(solver_type=1, min_position_iteration_count=1, max_position_iteration_count=255, min_velocity_iteration_count=0, max_velocity_iteration_count=255, enable_ccd=False, enable_stabilization=False, enable_enhanced_determinism=False, bounce_threshold_velocity=0.5, friction_offset_threshold=0.04, friction_correlation_distance=0.025, gpu_max_rigid_contact_count=8388608, gpu_max_rigid_patch_count=163840, gpu_found_lost_pairs_capacity=2097152, gpu_found_lost_aggregate_pairs_capacity=33554432, gpu_total_aggregate_pairs_capacity=2097152, gpu_collision_stack_size=67108864, gpu_heap_capacity=67108864, gpu_temp_buffer_capacity=16777216, gpu_max_num_partitions=8, gpu_max_soft_body_contacts=1048576, gpu_max_particle_contacts=1048576, solve_articulation_contact_last=False), physics_material=RigidBodyMaterialCfg(func=<function spawn_rigid_body_material at 0x0000018CCFCAA8E0>, static_friction=0.5, dynamic_friction=0.5, restitution=0.0, friction_combine_mode='average', restitution_combine_mode='average', compliant_contact_stiffness=0.0, compliant_contact_damping=0.0), render=RenderCfg(enable_translucency=None, enable_reflections=None, enable_global_illumination=None, antialiasing_mode=None, enable_dlssg=None, enable_dl_denoiser=None, dlss_mode=None, enable_direct_lighting=None, samples_per_pixel=None, enable_shadows=None, enable_ambient_occlusion=None, dome_light_upper_lower_strategy=None, carb_settings=None, rendering_mode=None), create_stage_in_memory=False), ui_window_class_type=<class 'isaaclab.envs.ui.manager_based_rl_env_window.ManagerBasedRLEnvWindow'>, seed=42, decimation=4, scene=WFSceneCfg(num_envs=2, env_spacing=2.5, lazy_sensor_update=True, replicate_physics=True, filter_collisions=True, clone_in_fabric=False, robot=ArticulationCfg(class_type=<class 'isaaclab.assets.articulation.articulation.Articulation'>, prim_path='/World/envs/env_.*/Robot', spawn=UsdFileCfg(func=<function spawn_from_usd at 0x0000018CCFD96C00>, visible=True, semantic_tags=None, copy_from_source=True, mass_props=None, deformable_props=None, rigid_props=RigidBodyPropertiesCfg(rigid_body_enabled=True, kinematic_enabled=None, disable_gravity=False, linear_damping=0.0, angular_damping=0.0, max_linear_velocity=1000.0, max_angular_velocity=1000.0, max_depenetration_velocity=1.0, max_contact_impulse=None, enable_gyroscopic_forces=None, retain_accelerations=False, solver_position_iteration_count=None, solver_velocity_iteration_count=None, sleep_threshold=None, stabilization_threshold=None), collision_props=None, activate_contact_sensors=True, scale=None, articulation_props=ArticulationRootPropertiesCfg(articulation_enabled=None, enabled_self_collisions=True, solver_position_iteration_count=4, solver_velocity_iteration_count=0, sleep_threshold=None, stabilization_threshold=None, fix_root_link=None), fixed_tendons_props=None, spatial_tendons_props=None, joint_drive_props=None, visual_material_path='material', visual_material=None, usd_path='C:\\Users\\nate\\Documents\\ChatGPT\\ERG2081\\CTBC_reproduction\\tron1-rl-isaaclab\\exts\\bipedal_locomotion\\bipedal_locomotion\\assets\\config\\../usd/WF_TRON1A/WF_TRON1A.usd', variants=None), init_state=ArticulationCfg.InitialStateCfg(pos=(0.0, 0.0, 0.9660000000000001), rot=(1.0, 0.0, 0.0, 0.0), lin_vel=(0.0, 0.0, 0.0), ang_vel=(0.0, 0.0, 0.0), joint_pos={'abad_L_Joint': 0.0, 'abad_R_Joint': 0.0, 'hip_L_Joint': 0.0, 'hip_R_Joint': 0.0, 'knee_L_Joint': 0.0, 'knee_R_Joint': 0.0}, joint_vel={'.*': 0.0}), collision_group=0, debug_vis=False, articulation_root_prim_path=None, soft_joint_pos_limit_factor=0.9, actuators={'legs': ImplicitActuatorCfg(class_type=<class 'isaaclab.actuators.actuator_pd.ImplicitActuator'>, joint_names_expr=['abad_L_Joint', 'abad_R_Joint', 'hip_L_Joint', 'hip_R_Joint', 'knee_L_Joint', 'knee_R_Joint'], effort_limit=80.0, velocity_limit=15.0, effort_limit_sim=None, velocity_limit_sim=None, stiffness=40.0, damping=2.5, armature=None, friction=0.0, dynamic_friction=None, viscous_friction=None), 'wheels': ImplicitActuatorCfg(class_type=<class 'isaaclab.actuators.actuator_pd.ImplicitActuator'>, joint_names_expr=['wheel_L_Joint', 'wheel_R_Joint'], effort_limit=80.0, velocity_limit=15.0, effort_limit_sim=None, velocity_limit_sim=None, stiffness=0.0, damping=0.8, armature=None, friction=0.0, dynamic_friction=None, viscous_friction=None)}, actuator_value_resolution_debug_print=False), height_scanner=None, terrain=TerrainImporterCfg(class_type=<class 'isaaclab.terrains.terrain_importer.TerrainImporter'>, collision_group=-1, prim_path='/World/ground', num_envs=2, terrain_type='plane', terrain_generator=None, usd_path=None, env_spacing=2.5, visual_material=MdlFileCfg(func=<function spawn_from_mdl_file at 0x0000018CCFCA8CC0>, mdl_path='None/Isaac/IsaacLab/Materials/TilesMarbleSpiderWhiteBrickBondHoned/TilesMarbleSpiderWhiteBrickBondHoned.mdl', project_uvw=True, albedo_brightness=None, texture_scale=(0.25, 0.25)), physics_material=RigidBodyMaterialCfg(func=<function spawn_rigid_body_material at 0x0000018CCFCAA8E0>, static_friction=1.0, dynamic_friction=1.0, restitution=1.0, friction_combine_mode='multiply', restitution_combine_mode='multiply', compliant_contact_stiffness=0.0, compliant_contact_damping=0.0), max_init_terrain_level=0, debug_vis=False), light=AssetBaseCfg(class_type=None, prim_path='/World/skyLight', spawn=DomeLightCfg(func=<function spawn_light at 0x0000018CCFC7A020>, visible=True, semantic_tags=None, copy_from_source=True, prim_type='DomeLight', color=(0.9, 0.9, 0.9), enable_color_temperature=False, color_temperature=6500.0, normalize=False, exposure=0.0, intensity=750.0, texture_file='None/Isaac/Materials/Textures/Skies/PolyHaven/kloofendal_43d_clear_puresky_4k.hdr', texture_format='automatic', visible_in_primary_ray=True), init_state=AssetBaseCfg.InitialStateCfg(pos=(0.0, 0.0, 0.0), rot=(1.0, 0.0, 0.0, 0.0)), collision_group=0, debug_vis=False), contact_forces=ContactSensorCfg(class_type=<class 'isaaclab.sensors.contact_sensor.contact_sensor.ContactSensor'>, prim_path='{ENV_REGEX_NS}/Robot/.*', update_period=0.005, history_length=4, debug_vis=False, track_pose=False, track_contact_points=False, max_contact_data_count_per_prim=4, track_air_time=True, force_threshold=1.0, filter_prim_paths_expr=[], visualizer_cfg=VisualizationMarkersCfg(prim_path='/Visuals/ContactSensor', markers={'contact': SphereCfg(func=<function spawn_sphere at 0x0000018FAADD4AE0>, visible=True, semantic_tags=None, copy_from_source=True, mass_props=None, rigid_props=None, collision_props=None, activate_contact_sensors=False, visual_material_path='material', visual_material=PreviewSurfaceCfg(func=<function spawn_preview_surface at 0x0000018CCFCA8E00>, diffuse_color=(1.0, 0.0, 0.0), emissive_color=(0.0, 0.0, 0.0), roughness=0.5, metallic=0.0, opacity=1.0), physics_material_path='material', physics_material=None, radius=0.02), 'no_contact': SphereCfg(func=<function spawn_sphere at 0x0000018FAADD4AE0>, visible=False, semantic_tags=None, copy_from_source=True, mass_props=None, rigid_props=None, collision_props=None, activate_contact_sensors=False, visual_material_path='material', visual_material=PreviewSurfaceCfg(func=<function spawn_preview_surface at 0x0000018CCFCA8E00>, diffuse_color=(0.0, 1.0, 0.0), emissive_color=(0.0, 0.0, 0.0), roughness=0.5, metallic=0.0, opacity=1.0), physics_material_path='material', physics_material=None, radius=0.02)}))), recorders=RecorderManagerBaseCfg(dataset_file_handler_class_type=<class 'isaaclab.utils.datasets.hdf5_dataset_file_handler.HDF5DatasetFileHandler'>, dataset_export_dir_path='/tmp/isaaclab/logs', dataset_filename='dataset', dataset_export_mode=<DatasetExportMode.EXPORT_ALL: 1>, export_in_record_pre_reset=True), observations=ObservarionsCfg(policy=ObservarionsCfg.PolicyCfg(concatenate_terms=True, concatenate_dim=-1, enable_corruption=True, history_length=None, flatten_history_dim=True, base_ang_vel=ObservationTermCfg(func=<function base_ang_vel at 0x0000019D78C6B920>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.05), clip=(-100.0, 100.0), scale=0.25, history_length=0, flatten_history_dim=True), proj_gravity=ObservationTermCfg(func=<function projected_gravity at 0x0000019D78C6BA60>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.025), clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), joint_pos=ObservationTermCfg(func=<function joint_pos_rel_exclude_wheel at 0x0000019DD0BC47C0>, params={'wheel_joints_name': ['wheel_[RL]_Joint']}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.01), clip=None, scale=None, history_length=0, flatten_history_dim=True), joint_vel=ObservationTermCfg(func=<function joint_vel_rel at 0x0000019D7BEE4860>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.01), clip=(-100.0, 100.0), scale=0.05, history_length=0, flatten_history_dim=True), last_action=ObservationTermCfg(func=<function last_action at 0x0000019D7BEE5260>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.01), clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True)), critic=ObservarionsCfg.CriticCfg(concatenate_terms=True, concatenate_dim=-1, enable_corruption=False, history_length=None, flatten_history_dim=True, base_lin_vel=ObservationTermCfg(func=<function base_lin_vel at 0x0000019D78C6B7E0>, params={}, modifiers=None, noise=None, clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), base_ang_vel=ObservationTermCfg(func=<function base_ang_vel at 0x0000019D78C6B920>, params={}, modifiers=None, noise=None, clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), proj_gravity=ObservationTermCfg(func=<function projected_gravity at 0x0000019D78C6BA60>, params={}, modifiers=None, noise=None, clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), joint_pos=ObservationTermCfg(func=<function joint_pos_rel at 0x0000019D7BEE44A0>, params={}, modifiers=None, noise=None, clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), joint_vel=ObservationTermCfg(func=<function joint_vel at 0x0000019D7BEE4720>, params={}, modifiers=None, noise=None, clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), last_action=ObservationTermCfg(func=<function last_action at 0x0000019D7BEE5260>, params={}, modifiers=None, noise=None, clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), heights=None, robot_joint_torque=ObservationTermCfg(func=<function robot_joint_torque at 0x0000019DD0B87C40>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_joint_acc=ObservationTermCfg(func=<function robot_joint_acc at 0x0000019DD0B87CE0>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), feet_lin_vel=ObservationTermCfg(func=<function feet_lin_vel at 0x0000019DD0BC4680>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='wheel_.*', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_mass=ObservationTermCfg(func=<function robot_mass at 0x0000019DD0B87E20>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_inertia=ObservationTermCfg(func=<function robot_inertia at 0x0000019DD0B87EC0>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_joint_pos=ObservationTermCfg(func=<function robot_joint_pos at 0x0000019DD0B87F60>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_joint_stiffness=ObservationTermCfg(func=<function robot_joint_stiffness at 0x0000019DD0BC4040>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_joint_damping=ObservationTermCfg(func=<function robot_joint_damping at 0x0000019DD0BC40E0>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_pos=ObservationTermCfg(func=<function robot_pos at 0x0000019DD0BC4180>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_vel=ObservationTermCfg(func=<function robot_vel at 0x0000019DD0BC4220>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), robot_material_properties=ObservationTermCfg(func=<function robot_material_properties at 0x0000019DD0BC42C0>, params={}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True), feet_contact_force=ObservationTermCfg(func=<function robot_contact_force at 0x0000019DD0BC4400>, params={'sensor_cfg': SceneEntityCfg(name='contact_forces', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='wheel_.*', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True)), commands=ObservarionsCfg.CommandsObsCfg(concatenate_terms=True, concatenate_dim=-1, enable_corruption=False, history_length=None, flatten_history_dim=True, velocity_commands=ObservationTermCfg(func=<function generated_commands at 0x0000019DD0BC4720>, params={'command_name': 'base_velocity'}, modifiers=None, noise=None, clip=None, scale=None, history_length=0, flatten_history_dim=True)), obsHistory=ObservarionsCfg.HistoryObsCfg(concatenate_terms=True, concatenate_dim=-1, enable_corruption=True, history_length=10, flatten_history_dim=False, base_ang_vel=ObservationTermCfg(func=<function base_ang_vel at 0x0000019D78C6B920>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.05), clip=(-100.0, 100.0), scale=0.25, history_length=0, flatten_history_dim=True), proj_gravity=ObservationTermCfg(func=<function projected_gravity at 0x0000019D78C6BA60>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.025), clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True), joint_pos=ObservationTermCfg(func=<function joint_pos_rel_exclude_wheel at 0x0000019DD0BC47C0>, params={'wheel_joints_name': ['wheel_[RL]_Joint']}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.01), clip=None, scale=None, history_length=0, flatten_history_dim=True), joint_vel=ObservationTermCfg(func=<function joint_vel_rel at 0x0000019D7BEE4860>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.01), clip=(-100.0, 100.0), scale=0.05, history_length=0, flatten_history_dim=True), last_action=ObservationTermCfg(func=<function last_action at 0x0000019D7BEE5260>, params={}, modifiers=None, noise=GaussianNoiseCfg(func=<function gaussian_noise at 0x0000018FAA407380>, operation='add', mean=0.0, std=0.01), clip=(-100.0, 100.0), scale=1.0, history_length=0, flatten_history_dim=True))), actions=ActionsCfg(joint_pos=JointPositionActionCfg(class_type=<class 'isaaclab.envs.mdp.actions.joint_actions.JointPositionAction'>, asset_name='robot', debug_vis=False, clip=None, joint_names=['abad_L_Joint', 'abad_R_Joint', 'hip_L_Joint', 'hip_R_Joint', 'knee_L_Joint', 'knee_R_Joint'], scale=0.25, offset=0.0, preserve_order=False, use_default_offset=True), joint_vel=JointVelocityActionCfg(class_type=<class 'isaaclab.envs.mdp.actions.joint_actions.JointVelocityAction'>, asset_name='robot', debug_vis=False, clip=None, joint_names=['wheel_L_Joint', 'wheel_R_Joint'], scale=1.0, offset=0.0, preserve_order=False, use_default_offset=True)), events=EventsCfg(prepare_quantity_for_tron1_piper=EventTermCfg(func=<function prepare_quantity_for_tron at 0x0000019DD0B877E0>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), add_base_mass=EventTermCfg(func=<class 'isaaclab.envs.mdp.events.randomize_rigid_body_mass'>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='base_Link', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'mass_distribution_params': (-1.0, 2.0), 'operation': 'add'}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), add_link_mass=EventTermCfg(func=<class 'isaaclab.envs.mdp.events.randomize_rigid_body_mass'>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='.*_[LR]_Link', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'mass_distribution_params': (0.8, 1.2), 'operation': 'scale'}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), radomize_rigid_body_mass_inertia=EventTermCfg(func=<function randomize_rigid_body_mass_inertia at 0x0000019DD0B87920>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'mass_inertia_distribution_params': (0.8, 1.2), 'operation': 'scale'}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), robot_physics_material=EventTermCfg(func=<class 'isaaclab.envs.mdp.events.randomize_rigid_body_material'>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='.*', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'static_friction_range': (0.4, 1.2), 'dynamic_friction_range': (0.7, 0.9), 'restitution_range': (0.0, 1.0), 'num_buckets': 48}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), robot_joint_stiffness_and_damping=EventTermCfg(func=<class 'isaaclab.envs.mdp.events.randomize_actuator_gains'>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names='.*', joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'stiffness_distribution_params': (32, 48), 'damping_distribution_params': (2.0, 3.0), 'operation': 'abs', 'distribution': 'uniform'}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), robot_center_of_mass=EventTermCfg(func=<function randomize_rigid_body_coms at 0x0000019DD0B879C0>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'com_distribution_params': ((-0.075, 0.075), (-0.075, 0.075), (-0.075, 0.075)), 'operation': 'add', 'distribution': 'uniform'}, mode='startup', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), reset_robot_base=EventTermCfg(func=<function reset_root_state_uniform at 0x0000019D78C6AA20>, params={'pose_range': {'x': (-0.5, 0.5), 'y': (-0.5, 0.5), 'yaw': (-3.14, 3.14)}, 'velocity_range': {'x': (-0.5, 0.5), 'y': (-0.5, 0.5), 'z': (-0.5, 0.5), 'roll': (-0.5, 0.5), 'pitch': (-0.5, 0.5), 'yaw': (-0.5, 0.5)}}, mode='reset', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), reset_robot_joints=EventTermCfg(func=<function reset_joints_by_offset at 0x0000019D78C6ACA0>, params={'position_range': (-0.2, 0.2), 'velocity_range': (-0.5, 0.5)}, mode='reset', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), randomize_actuator_gains=EventTermCfg(func=<class 'isaaclab.envs.mdp.events.randomize_actuator_gains'>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names='.*', joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'stiffness_distribution_params': (0.5, 2.0), 'damping_distribution_params': (0.5, 2.0), 'operation': 'scale', 'distribution': 'log_uniform'}, mode='reset', interval_range_s=None, is_global_time=False, min_step_count_between_reset=0), push_robot=EventTermCfg(func=<function apply_external_force_torque_stochastic at 0x0000019DD0B87880>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='base_Link', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'force_range': {'x': (-500.0, 500.0), 'y': (-500.0, 500.0), 'z': (-0.0, 0.0)}, 'torque_range': {'x': (-50.0, 50.0), 'y': (-50.0, 50.0), 'z': (-0.0, 0.0)}, 'probability': 0.002}, mode='interval', interval_range_s=(0.0, 0.0), is_global_time=False, min_step_count_between_reset=0)), rerender_on_reset=False, wait_for_textures=True, xr=None, teleop_devices=DevicesCfg(devices={}), export_io_descriptors=False, io_descriptors_output_dir=None, log_dir=None, is_finite_horizon=False, episode_length_s=20.0, rewards=RewardsCfg(keep_balance=RewardTermCfg(func=<function stay_alive at 0x0000019DD0BC4AE0>, params={}, weight=1.0), stand_still=RewardTermCfg(func=<function stand_still at 0x0000019DD0BC5260>, params={}, weight=-5.0), rew_lin_vel_xy=RewardTermCfg(func=<function track_lin_vel_xy_exp at 0x0000019D7BF1C2C0>, params={'command_name': 'base_velocity', 'std': 0.4472135954999579}, weight=3.0), rew_ang_vel_z=RewardTermCfg(func=<function track_ang_vel_z_exp at 0x0000019D7BF1C360>, params={'command_name': 'base_velocity', 'std': 0.5}, weight=1.0), rew_leg_symmetry=RewardTermCfg(func=<function leg_symmetry at 0x0000019DD0BC4FE0>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='wheel_.*', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'std': 0.7071067811865476}, weight=0.5), rew_same_foot_x_position=RewardTermCfg(func=<function same_feet_x_position at 0x0000019DD0BC5080>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='wheel_.*', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, weight=-50), pen_lin_vel_z=RewardTermCfg(func=<function lin_vel_z_l2 at 0x0000019D7BEE7600>, params={}, weight=-0.3), pen_ang_vel_xy=RewardTermCfg(func=<function ang_vel_xy_l2 at 0x0000019D7BEE77E0>, params={}, weight=-0.3), pen_joint_torque=RewardTermCfg(func=<function joint_torques_l2 at 0x0000019D7BEE7A60>, params={}, weight=-0.00016), pen_joint_accel=RewardTermCfg(func=<function joint_acc_l2 at 0x0000019D7BEE7C40>, params={}, weight=-1.5e-07), pen_action_rate=RewardTermCfg(func=<function action_rate_l2 at 0x0000019D7BEE7F60>, params={}, weight=-0.3), pen_non_wheel_pos_limits=RewardTermCfg(func=<function joint_pos_limits at 0x0000019D7BEE7D80>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names='(?!wheel_).*', joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, weight=-2.0), undesired_contacts=RewardTermCfg(func=<function undesired_contacts at 0x0000019D7BF1C0E0>, params={'sensor_cfg': SceneEntityCfg(name='contact_forces', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=['abad_.*', 'hip_.*', 'knee_.*', 'base_Link'], body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'threshold': 10.0}, weight=-0.25), pen_action_smoothness=RewardTermCfg(func=<class 'bipedal_locomotion.tasks.locomotion.mdp.rewards.ActionSmoothnessPenalty'>, params={}, weight=-0.03), pen_flat_orientation_l2=RewardTermCfg(func=<function flat_orientation_l2 at 0x0000019D7BEE7880>, params={}, weight=-12.0), pen_feet_distance=RewardTermCfg(func=<function feet_distance at 0x0000019DD0BC4EA0>, params={'min_feet_distance': 0.32, 'max_feet_distance': 0.35, 'feet_links_name': ['wheel_[RL]_Link']}, weight=-100), pen_base_height=RewardTermCfg(func=<function base_com_height at 0x0000019DD0BC5440>, params={'target_height': 0.8}, weight=-30.0), pen_joint_power_l1=RewardTermCfg(func=<function joint_powers_l1 at 0x0000019DD0BC4C20>, params={}, weight=-2e-05), pen_joint_vel_wheel_l2=RewardTermCfg(func=<function joint_vel_l2 at 0x0000019D7BEE7BA0>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names='wheel_.+', joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, weight=-0.005), pen_vel_non_wheel_l2=RewardTermCfg(func=<function joint_vel_l2 at 0x0000019D7BEE7BA0>, params={'asset_cfg': SceneEntityCfg(name='robot', joint_names='(?!wheel_).*', joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names=None, body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False)}, weight=-0.03)), terminations=TerminationsCfg(time_out=TerminationTermCfg(func=<function time_out at 0x0000019D7BF1C540>, params={}, time_out=True), base_contact=TerminationTermCfg(func=<function illegal_contact at 0x0000019D7BF1CAE0>, params={'sensor_cfg': SceneEntityCfg(name='contact_forces', joint_names=None, joint_ids=slice(None, None, None), fixed_tendon_names=None, fixed_tendon_ids=slice(None, None, None), body_names='base_Link', body_ids=slice(None, None, None), object_collection_names=None, object_collection_ids=slice(None, None, None), preserve_order=False), 'threshold': 1.0}, time_out=False)), curriculum=CurriculumCfg(terrain_levels=None), commands=CommandsCfg(base_velocity=UniformVelocityCommandCfg(class_type=<class 'isaaclab.envs.mdp.commands.velocity_command.UniformVelocityCommand'>, resampling_time_range=(3.0, 15.0), debug_vis=True, asset_name='robot', heading_command=True, heading_control_stiffness=1.0, rel_standing_envs=0.02, rel_heading_envs=1.0, ranges=UniformVelocityCommandCfg.Ranges(lin_vel_x=(-0.7, 0.7), lin_vel_y=(-0.5, 0.5), ang_vel_z=(-3.141592653589793, 3.141592653589793), heading=(-3.141592653589793, 3.141592653589793)), goal_vel_visualizer_cfg=VisualizationMarkersCfg(prim_path='/Visuals/Command/velocity_goal', markers={'arrow': UsdFileCfg(func=<function spawn_from_usd at 0x0000018CCFD96C00>, visible=True, semantic_tags=None, copy_from_source=True, mass_props=None, deformable_props=None, rigid_props=None, collision_props=None, activate_contact_sensors=False, scale=(0.5, 0.5, 0.5), articulation_props=None, fixed_tendons_props=None, spatial_tendons_props=None, joint_drive_props=None, visual_material_path='material', visual_material=PreviewSurfaceCfg(func=<function spawn_preview_surface at 0x0000018CCFCA8E00>, diffuse_color=(0.0, 1.0, 0.0), emissive_color=(0.0, 0.0, 0.0), roughness=0.5, metallic=0.0, opacity=1.0), usd_path='None/Isaac/Props/UIElements/arrow_x.usd', variants=None)}), current_vel_visualizer_cfg=VisualizationMarkersCfg(prim_path='/Visuals/Command/velocity_current', markers={'arrow': UsdFileCfg(func=<function spawn_from_usd at 0x0000018CCFD96C00>, visible=True, semantic_tags=None, copy_from_source=True, mass_props=None, deformable_props=None, rigid_props=None, collision_props=None, activate_contact_sensors=False, scale=(0.5, 0.5, 0.5), articulation_props=None, fixed_tendons_props=None, spatial_tendons_props=None, joint_drive_props=None, visual_material_path='material', visual_material=PreviewSurfaceCfg(func=<function spawn_preview_surface at 0x0000018CCFCA8E00>, diffuse_color=(0.0, 0.0, 1.0), emissive_color=(0.0, 0.0, 0.0), roughness=0.5, metallic=0.0, opacity=1.0), usd_path='None/Isaac/Props/UIElements/arrow_x.usd', variants=None)}))))})

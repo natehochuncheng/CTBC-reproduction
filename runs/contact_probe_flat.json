@@ -1,0 +1,16 @@
+{
+  "step_present": false,
+  "step_height_m": null,
+  "step_front_x_m": null,
+  "command_x_m_s": 0.35,
+  "sensor": "net normal force, world xy, once per 0.02 s; tangential force excluded",
+  "threshold_n": 30.0,
+  "frames": 250,
+  "terminated": false,
+  "max_left_xy_n": 4.363814878161065e-05,
+  "max_right_xy_n": 4.0455317503074184e-05,
+  "above_threshold_frames": 0,
+  "stable_frames": 0,
+  "first_selected": null,
+  "note": "Controlled force-detection probe only; actor has no CTBC, step geometry is not paper training terrain."
+}

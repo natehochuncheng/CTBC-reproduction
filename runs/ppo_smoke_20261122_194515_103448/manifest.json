@@ -1,0 +1,50 @@
+{
+  "task": "Isaac-Limx-WF-Blind-Flat-v0",
+  "num_envs": 4,
+  "additional_iterations": 2,
+  "seed": 42,
+  "save_interval": 1,
+  "upstream_revision": "a5645b1b4798c38a6076103ee6261b06865578e2",
+  "script_sha256": "1c0d617a42d6161f1f29caba2c11e0f5ec5925da772bb3070ae2303b097c9831",
+  "adapter_sha256": "6693ee8010be61017cd7fd975315efdb7acccd2566a0c28084746c7bb27860cd",
+  "ctbc_source_sha256": {
+    "ctbc_core.py": "8afeb292d8e38671dcddad2dcd75b4aad9d67369011ab81aa7cc069d2fb0ccb3",
+    "ctbc_action_mixer.py": "8d3b4bca67142674e566fea3ed46d32f3923b6861432969c41b1117765e47eb1",
+    "ctbc_gym_wrapper.py": "8166188ffa851ad5fa437397fc34f63564edb2e980e144bf516c1aa1a64e4d72"
+  },
+  "source_checkpoint": null,
+  "note": "Integration smoke only; 8 cm box, assumed 40 Nm, A=0.06, horizon=100, contact timing assumptions. No paper reward or terrain curriculum.",
+  "near_step": true,
+  "velocity_limits_rad_s": [
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    14.999999046325684,
+    39.999996185302734,
+    39.999996185302734
+  ],
+  "effort_limits_nm": [
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    40.0,
+    40.0
+  ],
+  "joint_names": [
+    "abad_L_Joint",
+    "abad_R_Joint",
+    "hip_L_Joint",
+    "hip_R_Joint",
+    "knee_L_Joint",
+    "knee_R_Joint",
+    "wheel_L_Joint",
+    "wheel_R_Joint"
+  ],
+  "torch_version": "2.7.0+cu128",
+  "cuda_version": "12.8"
+}

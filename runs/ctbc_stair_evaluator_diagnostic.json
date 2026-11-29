@@ -1,0 +1,35 @@
+{
+  "num_envs": 2,
+  "success": 0,
+  "failure": 2,
+  "unfinished": 0,
+  "success_rate": 0.0,
+  "success_distance_m": 1.0,
+  "max_steps": 50,
+  "step_dt_s": 0.02,
+  "note": "Forward-distance success threshold and time limit are explicitly assumed; paper details unspecified.",
+  "height_cm": 8,
+  "tread_width_m": 0.5,
+  "seed": 1234,
+  "forward_speed_m_s": 0.35,
+  "variant": "full",
+  "checkpoint": "C:\\Users\\nate\\Documents\\ChatGPT\\ERG2081\\CTBC_reproduction\\runs\\ppo_smoke_20261123_130837_12352\\model_1.pt",
+  "checkpoint_sha256": "0abe48a4652f0c695af63cad7098cc42766dde695208b5f2f930906c62af3103",
+  "checkpoint_iteration": 1,
+  "checkpoint_stage": 1,
+  "diagnostic_checkpoint_allowed": true,
+  "feedforward_enabled_during_evaluation": false,
+  "stair_geometry": "Isaac Lab pyramid; 8 m tile and tread-centered start are assumptions",
+  "randomization": "configured subset of Table III; IMU offset unavailable",
+  "start_x_m": -3.9835598760223387,
+  "first_riser_x_m": -3.754999876022339,
+  "sampled_gpu_peak_mib": 7434,
+  "individual_outcomes": [
+    2,
+    2
+  ],
+  "first_outcome_step": [
+    50,
+    41
+  ]
+}
